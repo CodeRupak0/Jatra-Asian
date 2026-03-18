@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jatra Asian しょくどう</title>
+  <link rel="icon" type="image/png" sizes="128x128" href="images/jatra.png">
+  <link rel="shortcut icon" href="images/jatra.png">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Noto+Serif+JP:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ══ TOP BAR ══ -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <span class="topbar-owner-name">Mira Khadka</span>
+      <span class="topbar-owner-title">Proprietor</span>
+    </div>
+    <div class="topbar-center">
+      <span class="restaurant-wordmark">Maa Durga <span>Company</span></span>
+    </div>
+    <nav class="topbar-right">
+      <ul class="topbar-nav">
+        <li><a href="miravisitingcard.png" target="_blank" rel="noopener">Owner</a></li>
+        <li><a href="#location-section">Location</a></li>
+        <li><a href="menu.pdf" target="_blank" rel="noopener">Menu</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ══ HERO ══ -->
+  <section class="hero">
+    <div class="hero-divider-top"></div>
+    <div class="hero-left" id="location">
+      <span class="location-label">Our Home</span>
+      <span class="location-city">Osaka, Japan</span>
+      <span class="location-address">
+        4 Chome-1154 Shindō,<br>
+         Matsubara, Osaka<br>
+        〒580-0015, Japan
+      </span>
+    </div>
+    <div class="hero-center">
+      <span class="hero-kanji">じゃとら &nbsp; しょくどう &nbsp; アジア</span>
+      <div class="hero-divider-ornament"><span></span><i>✦</i><span></span></div>
+      <h1 class="hero-name">JATRA <span class="highlight">ASIAN</span></h1>
+      <div class="hero-divider-ornament"><span></span><i>✦</i><span></span></div>
+      <p class="hero-motto">Authentic Asian Cuisine</p>
+    </div>
+    <div class="hero-right">
+      <span class="flags-label">Our Cuisines</span>
+      <div class="flags-row">
+        <div class="flag-item"><img class="flag-img" src="images/flag-thai.png" alt="Thailand" onerror="this.style.background='#de2910'"><span class="flag-label">Thailand</span></div>
+        <div class="flag-item"><img class="flag-img" src="images/flag-nepal.png" alt="Nepal" onerror="this.style.background='#bc002d'"><span class="flag-label">Nepali</span></div>
+        <div class="flag-item"><img class="flag-img" src="images/flag-india.png" alt="India" onerror="this.style.background='#003893'"><span class="flag-label">Indian</span></div>
+        </div>
+    </div>
+    <div class="hero-divider-bottom"></div>
+  </section>
+
+  <!-- ══ HOW TO ORDER ══ -->
+  <section class="howto-section">
+    <div class="howto-title">HOW TO<br>JATRA</div>
+    <div class="howto-divider"></div>
+    <div class="howto-steps">
+      <div class="howto-step"><span class="step-num">1</span><p class="step-text">Grab any seat and browse the menu</p></div>
+      <div class="howto-divider"></div>
+      <div class="howto-step"><span class="step-num">2</span><p class="step-text">Order food and drinks at the counter</p></div>
+      <div class="howto-divider"></div>
+      <div class="howto-step"><span class="step-num">3</span><p class="step-text">Keep your token visible on the table</p></div>
+    </div>
+  </section>
+
+  <!-- ══ MENU ══ -->
+  <section class="menu-section" id="menu">
+
+    <div class="menu-section-header">
+      <p class="section-label">Jatra Asian</p>
+      <h2 class="section-heading">Today's Menu</h2>
+    </div>
+
+    <!-- Sticky nav buttons — scroll to section -->
+    <div class="main-tab-bar" id="menu-nav">
+      <button class="main-tab active" data-target="section-food">Food</button>
+      <button class="main-tab" data-target="section-drink">Drink</button>
+      <button class="main-tab" data-target="section-happyhour">Happy Hour</button>
+    </div>
+
+    <!-- ════════════════════════════
+         FOOD SECTION
+    ════════════════════════════ -->
+    <div class="menu-block" id="section-food">
+      <h3 class="menu-block-title">Food</h3>
+
+      <!-- Food sub-nav chips -->
+      <div class="category-chips">
+        <span class="chip active" data-food="featured">Featured</span>
+        <span class="chip" data-food="soup-curry">Soup Curry</span>
+        <span class="chip" data-food="rice-curry">Rice Curry</span>
+        <span class="chip" data-food="nan-curry">Nan Curry</span>
+        <span class="chip" data-food="thai">Thai Cuisine</span>
+        <span class="chip" data-food="nepali">Nepali Cuisine</span>
+        <span class="chip" data-food="indian">Indian Cuisine</span>
+        <span class="chip" data-food="crapes">Crapes</span>
+      </div>
+
+      <!-- FEATURED -->
+      <div class="food-panel active" id="food-featured">
+        <p class="featured-label">Featured</p>
+        <div class="photo-strip-wrapper">
+          <div class="photo-strip">
+            <div class="photo-card"><img src="images/featured/1.png" alt="Crape 1" onerror="this.parentElement.style.background='#8b3030'"><div class="photo-card-overlay"></div></div>
+            <div class="photo-card"><img src="images/featured/2.png" alt="Crape 2" onerror="this.parentElement.style.background='#8b3030'"><div class="photo-card-overlay"></div></div>
+            <div class="photo-card"><img src="images/featured/3.png" alt="Rice Noodles" onerror="this.parentElement.style.background='#7a2020'"><div class="photo-card-overlay"></div></div>
+            <div class="photo-card"><img src="images/featured/4.png" alt="Cabbage Salad" onerror="this.parentElement.style.background='#6b1a1a'"><div class="photo-card-overlay"></div></div>
+            <div class="photo-card"><img src="images/featured/5.png" alt="Cabbage Salad" onerror="this.parentElement.style.background='#6b1a1a'"><div class="photo-card-overlay"></div></div>
+          </div>
+          <button class="strip-arrow strip-arrow-left" aria-label="Scroll left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg></button>
+          <button class="strip-arrow" aria-label="Scroll right"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg></button>
+        </div>
+      </div>
+
+      <!-- SOUP CURRY -->
+      <div class="food-panel" id="food-soup-curry">
+        <p class="featured-label">Soup Curry</p>
+        <div class="photo-strip-wrapper">
+          <div class="photo-strip">
+            <div class="photo-card"><img src="images/nepali soup curry/1.png" alt="Soup Curry 1" onerror="this.parentElement.style.background='#8b3030'"><div class="photo-card-overlay"></div></div>
+            <div class="photo-card"><img src="images/nepali soup curry/2.png" alt="Soup Curry 2" onerror="this.parentElement.style.background='#7a2020'"><div class="photo-card-overlay"></div></div>
+            <div class="photo-card"><img src="images/nepali soup curry/3.png" alt="Soup Curry 3" onerror="this.parentElement.style.background='#8b3030'"><div class="photo-card-overlay"></div></div>
+          </div>
+          <button class="strip-arrow strip-arrow-left" aria-label="Scroll left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg></button>
+          <button class="strip-arrow" aria-label="Scroll right"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg></button>
+        </div>
+      </div>
+
+      <!-- RICE CURRY -->
+      <div class="food-panel" id="food-rice-curry">
+        <p class="featured-label">Rice Curry</p>
+        <div class="photo-strip-wrapper">
+          <div class="photo-strip">
+            <div class="photo-card"><img src="images/curryrice/1.png" alt="Rice Curry 1" onerror="this.parentElement.style.background='#8b3030'"><div class="photo-card-overlay"></div></div>
+            <div class="photo-card"><img src="images/curryrice/2.png" alt="Rice Curry 2" onerror="this.parentElement.style.background='#7a2020'"><div class="photo-card-overlay"></div></div>
+            <div class="photo-card"><img src="images/curryrice/3.png" alt="Rice Curry 3" onerror="this.parentElement.style.background='#8b3030'"><div class="photo-card-overlay"></div></div>
+            <div class="photo-card"><img src="images/curryrice/4.png" alt="Rice Curry 4" onerror="this.parentElement.style.background='#7a2020'"><div class="photo-card-overlay"></div></div>
+          </div>
+          <button class="strip-arrow strip-arrow-left" aria-label="Scroll left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg></button>
+          <button class="strip-arrow" aria-label="Scroll right"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg></button>
+        </div>
+      </div>
+
+      <!-- NAN CURRY -->
+      <div class="food-panel" id="food-nan-curry">
+        <p class="featured-label">Nan Curry</p>
+        <div class="photo-strip-wrapper">
+          <div class="photo-strip">
+            <div class="photo-card"><img src="images/nancurry/1.png" alt="Nan Curry 1" onerror="this.parentElement.style.background='#8b3030'"><div class="photo-card-overlay"></div></div>
+            <div class="photo-card"><img src="images/nancurry/2.png" alt="Nan Curry 2" onerror="this.parentElement.style.background='#7a2020'"><div class="photo-card-overlay"></div></div>
+            <div class="photo-card"><img src="images/nancurry/3.png" alt="Nan Curry 3" onerror="this.parentElement.style.background='#8b3030'"><div class="photo-card-overlay"></div></div>
+            <div class="photo-card"><img src="images/nancurry/4.png" alt="Nan Curry 4" onerror="this.parentElement.style.background='#7a2020'"><div class="photo-card-overlay"></div></div>
+          </div>
+          <button class="strip-arrow strip-arrow-left" aria-label="Scroll left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg></button>
+          <button class="strip-arrow" aria-label="Scroll right"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg></button>
+        </div>
+      </div>
+
+      <!-- THAI CUISINE -->
+      <div class="food-panel" id="food-thai">
+        <p class="featured-label">Thai Cuisine</p>
+        <div class="photo-strip-wrapper">
+          <div class="photo-strip">
+            <div class="photo-card"><img src="images/thai/1.png" alt="Thai 1" onerror="this.parentElement.style.background='#8b3030'"><div class="photo-card-overlay"></div></div>
+            <div class="photo-card"><img src="images/thai/2.png" alt="Thai 2" onerror="this.parentElement.style.background='#7a2020'"><div class="photo-card-overlay"></div></div>
+            <div class="photo-card"><img src="images/thai/3.png" alt="Thai 3" onerror="this.parentElement.style.background='#8b3030'"><div class="photo-card-overlay"></div></div>
+            <div class="photo-card"><img src="images/thai/4.png" alt="Thai 4" onerror="this.parentElement.style.background='#7a2020'"><div class="photo-card-overlay"></div></div>
+            <div class="photo-card"><img src="images/thai/5.png" alt="Thai 5" onerror="this.parentElement.style.background='#8b3030'"><div class="photo-card-overlay"></div></div>
+            <div class="photo-card"><img src="images/thai/6.png" alt="Thai 6" onerror="this.parentElement.style.background='#7a2020'"><div class="photo-card-overlay"></div></div>
+          </div>
+          <button class="strip-arrow strip-arrow-left" aria-label="Scroll left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg></button>
+          <button class="strip-arrow" aria-label="Scroll right"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg></button>
+        </div>
+      </div>
+
+      <!-- NEPALI CUISINE -->
+      <div class="food-panel" id="food-nepali">
+        <p class="featured-label">Nepali Cuisine</p>
+        <div class="photo-strip-wrapper">
+          <div class="photo-strip">
+            <div class="photo-card"><img src="images/nepali/1.png" alt="Nepali 1" onerror="this.parentElement.style.background='#8b3030'"><div class="photo-card-overlay"></div></div>
+            <div class="photo-card"><img src="images/nepali/2.png" alt="Nepali 2" onerror="this.parentElement.style.background='#7a2020'"><div class="photo-card-overlay"></div></div>
+            <div class="photo-card"><img src="images/nepali/3.png" alt="Nepali 3" onerror="this.parentElement.style.background='#8b3030'"><div class="photo-card-overlay"></div></div>
+            <div class="photo-card"><img src="images/nepali/4.png" alt="Nepali 4" onerror="this.parentElement.style.background='#7a2020'"><div class="photo-card-overlay"></div></div>
+            <div class="photo-card"><img src="images/nepali/5.png" alt="Nepali 5" onerror="this.parentElement.style.background='#8b3030'"><div class="photo-card-overlay"></div></div>
+            <div class="photo-card"><img src="images/nepali/6.png" alt="Nepali 6" onerror="this.parentElement.style.background='#7a2020'"><div class="photo-card-overlay"></div></div>
+            <div class="photo-card"><img src="images/nepali/7.png" alt="Nepali 7" onerror="this.parentElement.style.background='#8b3030'"><div class="photo-card-overlay"></div></div>
+          </div>
+          <button class="strip-arrow strip-arrow-left" aria-label="Scroll left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg></button>
+          <button class="strip-arrow" aria-label="Scroll right"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg></button>
+        </div>
+      </div>
+
+      <!-- INDIAN CUISINE -->
+      <div class="food-panel" id="food-indian">
+        <p class="featured-label">Indian Cuisine</p>
+        <div class="photo-strip-wrapper">
+          <div class="photo-strip">
+            <div class="photo-card"><img src="images/indian/1.png" alt="Indian 1" onerror="this.parentElement.style.background='#8b3030'"><div class="photo-card-overlay"></div></div>
+            <div class="photo-card"><img src="images/indian/2.png" alt="Indian 2" onerror="this.parentElement.style.background='#7a2020'"><div class="photo-card-overlay"></div></div>
+            <div class="photo-card"><img src="images/indian/3.png" alt="Indian 3" onerror="this.parentElement.style.background='#8b3030'"><div class="photo-card-overlay"></div></div>
+          </div>
+          <button class="strip-arrow strip-arrow-left" aria-label="Scroll left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg></button>
+          <button class="strip-arrow" aria-label="Scroll right"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg></button>
+        </div>
+      </div>
+
+      <!-- CRAPES -->
+      <div class="food-panel" id="food-crapes">
+        <p class="featured-label">Crapes</p>
+        <div class="photo-strip-wrapper">
+          <div class="photo-strip">
+            <div class="photo-card"><img src="images/crapes/1.png" alt="Crape 1" onerror="this.parentElement.style.background='#8b3030'"><div class="photo-card-overlay"></div></div>
+            <div class="photo-card"><img src="images/crapes/2.png" alt="Crape 2" onerror="this.parentElement.style.background='#7a2020'"><div class="photo-card-overlay"></div></div>
+            <div class="photo-card"><img src="images/crapes/3.png" alt="Crape 3" onerror="this.parentElement.style.background='#8b3030'"><div class="photo-card-overlay"></div></div>
+          </div>
+          <button class="strip-arrow strip-arrow-left" aria-label="Scroll left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg></button>
+          <button class="strip-arrow" aria-label="Scroll right"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg></button>
+        </div>
+      </div>
+
+    </div><!-- end section-food -->
+
+    <!-- ════════════════════════════
+         DRINK SECTION
+    ════════════════════════════ -->
+    <div class="menu-block" id="section-drink">
+      <h3 class="menu-block-title">Drink</h3>
+      <p class="menu-block-empty">Drink menu coming soon.</p>
+    </div>
+
+    <!-- ════════════════════════════
+         HAPPY HOUR SECTION
+    ════════════════════════════ -->
+    <div class="menu-block" id="section-happyhour">
+      <h3 class="menu-block-title">Happy Hour</h3>
+      <p class="menu-block-empty">Happy hour specials coming soon.</p>
+    </div>
+
+  </section>
+
+  <!-- ══ LOCATION SECTION ══ -->
+  <section class="location-section" id="location-section">
+
+    <div class="location-header">
+      <p class="section-label">Find Us</p>
+      <h2 class="section-heading">Our <span style="font-style:italic;color:var(--red-warm)">Location</span></h2>
+      <p class="location-subtext">
+        4-chōme-1154 Shindō, Matsubara, Osaka 〒580-0015, Japan
+        &nbsp;·&nbsp; <span class="location-subtext-jp">大阪府松原市新堂</span>
+      </p>
+    </div>
+
+    <div class="map-wrapper">
+      <iframe
+        class="map-container"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3285.5260281386995!2d135.54952457524817!3d34.565554190453085!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000d9002166cf27%3A0x923dc9b44f098b78!2zSkFUUkEgYXNpYW4g44GX44KH44GP44Gp44GG!5e0!3m2!1sen!2sus!4v1773857029820!5m2!1sen!2sus"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+
+      <!-- Get Directions — top right -->
+      <a class="map-directions-btn"
+         href="https://maps.app.goo.gl/ApmRz9KuRAJY7Vxv8"
+         target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+             stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+        </svg>
+        Get Directions
+      </a>
+
+    </div>
+
+  </section>
+
+   <!-- ══ CONTACT SECTION ══ -->
+  <section class="contact-section" id="contact">
+
+    <div class="contact-inner">
+
+      <!-- LEFT — branding -->
+      <div class="contact-brand">
+        <img src="images/logo.png" alt="Jatra Logo" class="contact-logo"
+             onerror="this.style.display='none'">
+        <h2 class="contact-brand-name">Jatra Asian<br><span>しょくどう</span></h2>
+        <p class="contact-brand-sub">Authentic Asian Cuisine · Osaka, Japan</p>
+      </div>
+
+      <!-- DIVIDER -->
+      <div class="contact-divider"></div>
+
+      <!-- RIGHT — contact details -->
+      <div class="contact-details">
+
+        <h3 class="contact-heading">Contact Us</h3>
+
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1.21h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.8a16 16 0 0 0 6 6l.86-.86a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.5 16z"></path>
+            </svg>
+          </div>
+          <div class="contact-text">
+            <span class="contact-label">Landline</span>
+            <a href="tel:0722487085" class="contact-value">072-248-7085</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+              <line x1="12" y1="18" x2="12.01" y2="18"></line>
+            </svg>
+          </div>
+          <div class="contact-text">
+            <span class="contact-label">Mobile</span>
+            <a href="tel:09092511379" class="contact-value">090-9251-1379</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </div>
+          <div class="contact-text">
+            <span class="contact-label">Email</span>
+            <a href="mailto:km915972@gmail.com" class="contact-value">km915972@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+          </div>
+          <div class="contact-text">
+            <span class="contact-label">Address</span>
+            <span class="contact-value">大阪府松原市新堂4丁目1154<br>イオンタウン松原 フードコート</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="footer-strip">
+    © 2026 Jatra Asian しょくどう &nbsp;·&nbsp; Osaka, Japan &nbsp;·&nbsp; All rights reserved
+    <span>©Developed by Rupak Khadka</span>
+  </footer>
+
+  <script>
+    // ── Nav buttons scroll to section + highlight active ──
+    const navBtns = document.querySelectorAll('.main-tab[data-target]');
+
+    navBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = document.getElementById(btn.dataset.target);
+        if (!target) return;
+        // offset for sticky nav bar height (~60px) + menu-section padding
+        const offset = document.getElementById('menu-nav').offsetHeight + 20;
+        const top = target.getBoundingClientRect().top + window.scrollY - offset - 80;
+        window.scrollTo({ top, behavior: 'smooth' });
+      });
+    });
+
+    // highlight nav button based on scroll position
+    const sections = ['section-food', 'section-drink', 'section-happyhour'];
+    window.addEventListener('scroll', () => {
+      let current = sections[0];
+      sections.forEach(id => {
+        const el = document.getElementById(id);
+        if (el && window.scrollY >= el.offsetTop - 200) current = id;
+      });
+      navBtns.forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.target === current);
+      });
+    }, { passive: true });
+
+    // ── Food chip switching — only shows one panel at a time ──
+    document.querySelectorAll('.chip[data-food]').forEach(chip => {
+      chip.addEventListener('click', () => {
+        chip.closest('.category-chips')
+            .querySelectorAll('.chip')
+            .forEach(c => c.classList.remove('active'));
+        chip.classList.add('active');
+        document.querySelectorAll('.food-panel').forEach(p => p.classList.remove('active'));
+        const panel = document.getElementById('food-' + chip.dataset.food);
+        if (panel) {
+          panel.classList.add('active');
+          setTimeout(() => initCarousels(), 60);
+        }
+      });
+    });
+
+    // ── Carousel ──
+    function smoothScroll(el, target, duration) {
+      const start = el.scrollLeft;
+      const change = target - start;
+      const startTime = performance.now();
+      function step(now) {
+        const elapsed = now - startTime;
+        const progress = Math.min(elapsed / duration, 1);
+        const ease = progress < 0.5
+          ? 2 * progress * progress
+          : -1 + (4 - 2 * progress) * progress;
+        el.scrollLeft = start + change * ease;
+        if (progress < 1) requestAnimationFrame(step);
+        else updateArrows(el);
+      }
+      requestAnimationFrame(step);
+    }
+
+    function updateArrows(strip) {
+      const wrapper = strip.closest('.photo-strip-wrapper');
+      if (!wrapper) return;
+      const arrowR = wrapper.querySelector('.strip-arrow:not(.strip-arrow-left)');
+      const arrowL = wrapper.querySelector('.strip-arrow-left');
+      const atStart = strip.scrollLeft <= 2;
+      const atEnd   = strip.scrollLeft + strip.clientWidth >= strip.scrollWidth - 2;
+      if (arrowL) arrowL.classList.toggle('visible', !atStart);
+      if (arrowR) arrowR.classList.toggle('visible', !atEnd && strip.scrollWidth > strip.clientWidth + 2);
+    }
+
+    function initCarousels() {
+      document.querySelectorAll('.photo-strip-wrapper').forEach(wrapper => {
+        const strip  = wrapper.querySelector('.photo-strip');
+        const arrowR = wrapper.querySelector('.strip-arrow:not(.strip-arrow-left)');
+        const arrowL = wrapper.querySelector('.strip-arrow-left');
+        if (!strip || !arrowR || !arrowL) return;
+
+        const cardW = () => {
+          const c = strip.querySelector('.photo-card');
+          return c ? c.offsetWidth + 10 : 200;
+        };
+
+        const newR = arrowR.cloneNode(true);
+        const newL = arrowL.cloneNode(true);
+        arrowR.replaceWith(newR);
+        arrowL.replaceWith(newL);
+
+        newR.addEventListener('click', () => {
+          const target = Math.min(strip.scrollLeft + cardW() * 5, strip.scrollWidth - strip.clientWidth);
+          smoothScroll(strip, target, 500);
+        });
+        newL.addEventListener('click', () => {
+          const target = Math.max(strip.scrollLeft - cardW() * 5, 0);
+          smoothScroll(strip, target, 500);
+        });
+
+        strip.addEventListener('scroll', () => updateArrows(strip), { passive: true });
+        strip.scrollLeft = 0;
+        setTimeout(() => updateArrows(strip), 80);
+      });
+    }
+
+    window.addEventListener('DOMContentLoaded', () => setTimeout(initCarousels, 100));
+    window.addEventListener('resize', () => setTimeout(initCarousels, 150));
+  </script>
+
+</body>
+</html>
